@@ -1,0 +1,4 @@
+node_modules
+build
+.env
+claude_desktop_config.json

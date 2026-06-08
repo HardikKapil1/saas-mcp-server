@@ -1,0 +1,20 @@
+{
+  "name": "saas-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsc && node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "axios": "latest",
+    "dotenv": "^17.4.2",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "typescript": "5.9"
+  }
+}
